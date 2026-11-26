@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JR Cosmetics — Révélez votre beauté | Martinique</title>
+<meta name="description" content="JR Cosmetics, beauté et bien-être au Lamentin, Martinique. Contactez-nous sur WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root{--noir:#0a0a0a;--rose:#e6007e;--rose-clair:#ff5cb0;--fond:#fff;--texte:#2a1a24;--gris:#7a6a73;--jaune:#fff3c4}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:Poppins,system-ui,sans-serif;color:var(--texte);background:var(--fond);line-height:1.6}
+a{color:var(--rose);text-decoration:none;font-weight:600}
+a:focus-visible,button:focus-visible{outline:3px solid var(--rose-clair);outline-offset:3px}
+.script{font-family:'Great Vibes',cursive;font-weight:400;color:var(--rose-clair)}
+header{position:sticky;top:0;z-index:10;background:var(--noir);display:flex;align-items:center;justify-content:space-between;padding:14px 20px}
+.logo{font-size:1.25rem;font-weight:700;color:#fff;letter-spacing:.02em}
+.logo img{height:46px;width:auto;display:block}.flogo{width:min(320px,80%);height:auto}
+.burger{background:none;border:0;color:#fff;font-size:1.8rem;cursor:pointer;line-height:1}
+nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--noir);padding:8px 20px 20px;border-top:1px solid #2a2a2a}
+nav.open{display:block}
+nav a{display:block;padding:12px 0;color:#fff;font-weight:500}.steps .card{margin-bottom:0}.tarifs{list-style:none;margin:10px 0}.tarifs li{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid #f0d4e3;font-size:.95rem}.tarifs b{color:var(--rose)}.num{font-family:"Great Vibes",cursive;color:var(--rose);font-size:2.6rem;line-height:1}.rose{background:linear-gradient(#fff,#fdeaf3);max-width:none}.rose>div{max-width:960px;margin:0 auto}.center{text-align:center}.cta{background:var(--noir);color:#fff;text-align:center;max-width:none}.cta p{color:#cfc3c9;margin:8px 0 18px}.cta a.l{font-size:1.2rem}
+.hero{background:var(--noir);color:#fff;text-align:center;padding:70px 24px 80px}
+.hero h1{font-size:2.4rem;line-height:1.15;font-weight:700}
+.hero .script{display:block;font-size:3rem;margin-top:6px}
+.hero p{max-width:34ch;margin:18px auto 30px;color:#cfc3c9}
+.btn{display:inline-block;background:var(--rose);color:#fff;padding:14px 28px;border-radius:999px;font-weight:600}
+.btn.ghost{background:none;border:2px solid var(--rose);color:var(--rose-clair);margin-left:8px}
+section{padding:64px 24px;max-width:960px;margin:0 auto}
+h2{font-size:2rem;font-weight:700;line-height:1.2;margin-bottom:12px}
+h2 .script{font-size:2.4rem}
+.intro{color:var(--gris);max-width:52ch;margin-bottom:28px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.card{border:1px solid #f0d4e3;border-radius:18px;padding:22px}
+.card .photo{height:160px;border-radius:12px;background:linear-gradient(135deg,#ffd6ea,#e6007e33);margin-bottom:14px}
+.card h3{font-size:1.05rem}
+.card p{color:var(--gris);font-size:.92rem;margin:4px 0 12px}
+.contact .tel{display:block;margin:14px 0}
+.legal{background:#faf5f8;max-width:none}
+.legal>div{max-width:960px;margin:0 auto}
+.legal h3{margin:26px 0 8px;font-size:1.15rem}
+.legal p{margin:6px 0;font-size:.95rem}
+.todo{background:var(--jaune);padding:1px 6px;border-radius:4px}
+footer{background:var(--noir);text-align:center;padding:48px 24px 36px;color:#bbb}
+footer .logo{font-size:1.6rem}
+footer .script{font-size:1.8rem;margin:14px 0 22px;line-height:1.3}
+footer a{display:block;padding:7px}
+footer small{display:block;margin-top:18px;color:#888}
+.wa{position:fixed;right:16px;bottom:16px;background:#1f9d55;color:#fff;padding:14px 22px;border-radius:999px;box-shadow:0 4px 14px #0004;z-index:9}
+@media(min-width:720px){.burger{display:none}nav{display:flex;position:static;gap:26px;padding:0;border:0;background:none}nav a{padding:0}.hero h1{font-size:3.4rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="#"><img src="logo.png" alt="JR Cosmetics, révélez votre beauté"></a>
+  <button class="burger" aria-label="Menu" aria-expanded="false" onclick="var n=document.getElementById('menu');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">&#9776;</button>
+  <nav id="menu" onclick="this.classList.remove('open')">
+    <a href="#boutique">Boutique</a>
+    <a href="#commande">Commander</a>
+    <a href="#contact">Contact</a>
+    <a href="#legal">Informations légales</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>Révélez votre beauté <span class="script">votre beauté, notre priorité</span></h1>
+  <p>Beauté, bien-être et confiance en soi. Des produits sélectionnés avec soin, depuis la Martinique.</p>
+  <a class="btn" href="#boutique">Voir la boutique</a><a class="btn ghost" href="#contact">Nous contacter</a>
+</div>
+
+<section id="boutique">
+  <h2>La <span class="script">boutique</span></h2>
+  <p class="intro">Découvrez nos produits. Une question ou une envie ? Écrivez-nous sur WhatsApp, nous vous répondons directement.</p>
+  <div class="grid">
+    <div class="card"><div class="photo"></div><h3>Nom du produit 1</h3><p>Courte description du produit.</p><a href="https://wa.me/596696029642?text=Bonjour%2C%20je%20souhaite%20des%20informations%20sur%20le%20produit%201">Demander des infos</a></div>
+    <div class="card"><div class="photo"></div><h3>Nom du produit 2</h3><p>Courte description du produit.</p><a href="https://wa.me/596696029642?text=Bonjour%2C%20je%20souhaite%20des%20informations%20sur%20le%20produit%202">Demander des infos</a></div>
+    <div class="card"><div class="photo"></div><h3>Nom du produit 3</h3><p>Courte description du produit.</p><a href="https://wa.me/596696029642?text=Bonjour%2C%20je%20souhaite%20des%20informations%20sur%20le%20produit%203">Demander des infos</a></div>
+  </div>
+</section>
+
+<section class="rose" id="conseils"><div>
+  <h2>Conseils &amp; <span class="script">précautions</span></h2>
+  <p class="intro">Hydratez-vous régulièrement. Respectez les conseils figurant sur l’emballage de chaque produit. Par précaution, certains produits sont déconseillés aux femmes enceintes ou allaitantes et aux personnes ayant des problèmes de santé. En cas de doute, demandez conseil à un professionnel de santé.</p>
+</div></section>
+
+<section id="commande" class="steps">
+  <h2 class="center">Comment <span class="script">commander</span> ?</h2>
+  <div class="grid">
+    <div class="card"><div class="num">01</div><h3>Choisissez</h3><p>Parcourez la boutique et notez vos produits favoris.</p></div>
+    <div class="card"><div class="num">02</div><h3>Écrivez-nous</h3><p>Envoyez votre liste à JR Cosmetics via WhatsApp : nous confirmons la disponibilité, le prix et la livraison.</p></div>
+    <div class="card"><div class="num">03</div><h3>Réglez</h3><p>Nous vous indiquons les moyens de paiement avant la validation de votre commande.</p></div>
+  </div>
+  <div class="grid" style="margin-top:22px">
+    <div class="card"><h3>Livraison Martinique, Guadeloupe, Guyane</h3>
+      <ul class="tarifs"><li><span>0 à 0,5 kg</span><b>10,90 €</b></li><li><span>0,5 à 2 kg</span><b>14,90 €</b></li><li><span>2 à 5 kg</span><b>17,90 €</b></li><li><span>5 kg ou plus</span><b>27,90 €</b></li></ul>
+      <p>Colissimo suivi. Délai indicatif : 7 à 10 jours après l’expédition, hors jours fériés et délais de douane.</p></div>
+    <div class="card"><h3>Livraison France métropolitaine</h3>
+      <ul class="tarifs"><li><span>0 à 0,5 kg</span><b>16,90 €</b></li><li><span>0,5 à 1 kg</span><b>16,90 €</b></li><li><span>1 kg ou plus</span><b>19,90 €</b></li></ul>
+      <p>Colissimo suivi. Délai indicatif : 15 à 20 jours après l’expédition, hors jours fériés et délais de douane.</p></div>
+    <div class="card"><h3>Retrait</h3>
+      <p>Retrait à Main Propre, 97232 Le Lamentin, après confirmation de votre commande sur WhatsApp au 0696 02 96 42, sous 48 h hors week-end et jours fériés. Frais de préparation : 12 €.</p></div>
+  </div>
+  <p class="intro" style="margin-top:22px">Colissimo suivi. Paiement en 1 fois par carte. Paiement en 3 à 4 fois dès 150 € et jusqu’à 12 fois dès 200 €, par lien de paiement en ligne ; les frais sont détaillés avant paiement.</p>
+</section>
+
+<section class="cta">
+  <h2 style="color:#fff">Votre beauté, notre <span class="script">priorité</span></h2>
+  <p>Un avis ou une question ? Nous serons ravis d’échanger avec vous.</p>
+  <a class="l" href="https://wa.me/596696029642">Contacter JR Cosmetics &#8599;</a>
+</section>
+
+<section id="contact" class="contact">
+  <h2>À votre <span class="script">écoute</span></h2>
+  <p class="intro">JR Cosmetics · Palmiste, 97232 Le Lamentin, Martinique</p>
+  <a class="tel" href="https://wa.me/596696029642">WhatsApp · 0696 02 96 42 &#8599;</a>
+  <a class="tel" href="tel:+596696029642">Téléphone · 0696 02 96 42 &#8599;</a>
+  <a class="tel" href="mailto:beautyglams972@gmail.com">beautyglams972@gmail.com &#8599;</a>
+</section>
+
+<section id="legal" class="legal"><div>
+  <h2>Informations légales</h2>
+
+  <h3>Mentions légales</h3>
+  <p>Site : JR Cosmetics, Palmiste, 97232 Le Lamentin, Martinique, France.</p>
+  <p>Téléphone : 0696 02 96 42 · E-mail : beautyglams972@gmail.com</p>
+  <p>Hébergeur : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
+
+  <h3>Conditions générales</h3>
+  <p>Chaque produit est présenté avec ses caractéristiques et son prix en euros. Les photographies sont illustratives. Les frais de livraison et de paiement fractionné sont indiqués avant validation de la commande.</p>
+  <p>Droit de rétractation : 14 jours à compter de la réception, sauf exceptions prévues par la loi. Garanties légales de conformité et contre les vices cachés.</p>
+  <p>Réclamations : beautyglams972@gmail.com ou 0696 02 96 42.</p>
+
+  <h3>Politique de confidentialité</h3>
+  <p>Nous collectons uniquement les informations nécessaires pour traiter vos demandes et vos commandes (nom, adresse, e-mail, téléphone). Pour exercer vos droits : beautyglams972@gmail.com.</p>
+
+  <h3>Politique de cookies</h3>
+  <p>Ce site n’utilise aucun cookie ni outil de mesure d’audience.</p>
+</div></section>
+
+<footer>
+  <img class="flogo" src="logo.png" alt="JR Cosmetics">
+  <div class="script">Révélez votre beauté · Votre beauté, notre priorité</div>
+  <a href="#legal">Conditions générales</a>
+  <a href="#legal">Politique de confidentialité</a>
+  <a href="#legal">Politique de cookies</a>
+  <small>© 2026 JR Cosmetics · Martinique</small>
+</footer>
+
+<a class="wa" href="https://wa.me/596696029642">WhatsApp</a>
+</body>
+</html>
