@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JR SIGNATURE — L’art du bien-être | Martinique</title>
+<meta name="description" content="JR SIGNATURE, boutique de bien-être et de beauté au Lamentin, Martinique. Commandez sur WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--plum:#3E1A36;--rose:#FBF5F7;--mist:#F0E4EB;--gold:#A9772A;--ink:#2B2229;
+--serif:"Cormorant Garamond",Georgia,serif;--sans:"Jost",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:400 1.05rem/1.65 var(--sans);color:var(--ink);background:var(--rose)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 1.25rem}
+header{background:var(--rose);border-bottom:1px solid var(--mist);position:sticky;top:0;z-index:5}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-block:.8rem}
+.logo{font:600 1.35rem var(--serif);letter-spacing:.06em;text-decoration:none;color:var(--plum)}
+nav{display:flex;gap:1.25rem;font-size:.95rem}
+nav a{text-decoration:none}nav a:hover{color:var(--gold)}
+.btn{display:inline-block;background:var(--plum);color:#fff;padding:.8rem 1.5rem;border-radius:2px;text-decoration:none;font-weight:500}
+.btn:hover{background:#2c1126}
+.btn.alt{background:transparent;color:var(--plum);border:1.5px solid var(--plum)}
+.hero{background:var(--plum);color:#fff;padding:clamp(4rem,12vw,8rem) 0}
+.hero h1{font:500 clamp(3rem,10vw,6.5rem)/.95 var(--serif);letter-spacing:.02em}
+.hero p{max-width:34rem;margin:1.5rem 0 2rem;color:#E9D9E3;font-size:1.15rem}
+.hero .btn{background:var(--gold)}.hero .btn:hover{background:#8f6420}
+.hero .btn.alt{background:transparent;border-color:#E9D9E3;color:#fff}
+section{padding:4rem 0}
+h2{font:600 clamp(2rem,5vw,2.8rem)/1.1 var(--serif);color:var(--plum);margin-bottom:1rem}
+.two{display:grid;gap:2.5rem;grid-template-columns:1fr 1fr}
+.band{background:var(--mist)}
+#grille{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));margin-top:1.5rem}
+.prod{background:#fff;border:1px solid var(--mist);padding:1.25rem;display:flex;flex-direction:column;gap:.5rem}
+.prod img{width:100%;aspect-ratio:1;object-fit:cover}
+.prod h3{font:600 1.4rem var(--serif);color:var(--plum)}
+.prod .prix{font-weight:500;color:var(--gold)}
+.prod .btn{margin-top:auto;text-align:center;font-size:.95rem}
+.vide{background:#fff;border:1px dashed var(--gold);padding:1.5rem;margin-top:1.5rem}
+dl{display:grid;grid-template-columns:auto 1fr;gap:.4rem 1.25rem}dt{font-weight:500}
+footer{background:var(--plum);color:#E9D9E3;padding:2.5rem 0;font-size:.95rem}
+footer a{margin-right:1.25rem}
+.legal h3{font:600 1.3rem var(--serif);color:var(--plum);margin:1.5rem 0 .4rem}
+.todo{background:#FFF3CD;padding:0 .3rem}
+.wa{position:fixed;right:1rem;bottom:1rem;background:#1E8E4E;color:#fff;padding:.8rem 1.2rem;border-radius:99px;text-decoration:none;font-weight:500;box-shadow:0 2px 8px rgba(0,0,0,.25);z-index:6}
+@media(max-width:700px){.two{grid-template-columns:1fr}nav{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="#">JR SIGNATURE</a>
+<nav aria-label="Navigation principale"><a href="#boutique">Boutique</a><a href="#infos">Livraison et paiement</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="#contact">Commander</a>
+</div></header>
+
+<main>
+<div class="hero"><div class="wrap">
+<h1>L’art du<br>bien-être</h1>
+<p>Beauté, bien-être et confiance en soi. Des produits sélectionnés avec soin, depuis la Martinique.</p>
+<a class="btn" href="#boutique">Voir la boutique</a>
+<a class="btn alt" href="#contact">Commander sur WhatsApp</a>
+</div></div>
+
+<section id="apropos"><div class="wrap two">
+<div>
+<h2>Prenez soin de vous avec élégance</h2>
+<p>JR SIGNATURE est une boutique dédiée au bien-être, à la beauté et à la confiance en soi. Nous sélectionnons des produits pensés pour accompagner vos envies et vos moments de détente au quotidien.</p>
+</div>
+<div>
+<h2>Notre engagement</h2>
+<p>Chaque produit est présenté avec sa description, ses caractéristiques, ses conseils d’utilisation et ses précautions éventuelles. Vous avez une question ? Nous répondons directement par téléphone ou WhatsApp.</p>
+</div>
+</div></section>
+
+<section id="boutique" class="band"><div class="wrap">
+<h2>La boutique</h2>
+<p>Pour commander, touchez « Commander » sur un produit : votre message WhatsApp est déjà prêt.</p>
+<div id="grille"></div>
+</div></section>
+
+<section id="infos"><div class="wrap two">
+<div>
+<h2>Livraison</h2>
+<p>Chaque commande est préparée avec soin. Les destinations desservies, les frais de livraison et les délais estimés vous sont indiqués avant la validation de votre achat. Un suivi vous est communiqué lorsqu’il est disponible.</p>
+</div>
+<div>
+<h2>Paiement</h2>
+<p>Les moyens de paiement proposés vous sont indiqués au moment de la commande. Un paiement en plusieurs fois (3, 4 ou 12 échéances) peut être proposé lorsqu’il est disponible, selon le montant de la commande et l’acceptation du prestataire de paiement. Le total, les échéances et les éventuels frais vous sont présentés avant confirmation.</p>
+</div>
+</div></section>
+
+<section id="contact" class="band"><div class="wrap">
+<h2>Contact et commandes</h2>
+<p>Une question sur un produit, une commande ou une livraison ?</p>
+<p style="margin:1.5rem 0"><a class="btn" id="wa-main" href="#">Commander sur WhatsApp : 0696 02 96 42</a></p>
+<dl>
+<dt>Téléphone / WhatsApp</dt><dd><a href="tel:+596696029642">0696 02 96 42</a></dd>
+<dt>E-mail</dt><dd><a href="mailto:beautyglams972@gmail.com">beautyglams972@gmail.com</a></dd>
+<dt>Adresse</dt><dd>Palmiste, 97232 Le Lamentin, Martinique</dd>
+</dl>
+</div></section>
+
+<section id="legal" class="legal"><div class="wrap">
+<h2>Informations légales</h2>
+<p><strong>Brouillon.</strong> Les champs surlignés sont à compléter avant de publier le site. Faites relire ces textes avant mise en ligne.</p>
+
+<h3>Mentions légales</h3>
+<p>Site : JR SIGNATURE, exploité par JR COSMETICS.<br>
+Statut juridique : <span class="todo">à compléter</span><br>
+SIRET : <span class="todo">à compléter</span><br>
+Adresse : Palmiste, 97232 Le Lamentin, Martinique, France <span class="todo">(adresse complète à confirmer)</span><br>
+Téléphone : 0696 02 96 42 · E-mail : beautyglams972@gmail.com<br>
+Directeur ou directrice de la publication : <span class="todo">nom et prénom à compléter</span><br>
+Hébergeur : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis <span class="todo">(à vérifier)</span></p>
+
+<h3>Conditions générales de vente</h3>
+<p><strong>Objet.</strong> Ces conditions encadrent les ventes de produits sur JR SIGNATURE, exploitée par JR COSMETICS.</p>
+<p><strong>Produits et prix.</strong> Chaque produit est décrit avec ses caractéristiques essentielles et son prix en euros. Les photographies sont illustratives. Les frais de livraison et de paiement fractionné sont indiqués avant validation. Régime de TVA : <span class="todo">à confirmer</span>.</p>
+<p><strong>Commandes et paiement.</strong> Toute commande suppose des informations exactes et l’acceptation des présentes conditions. Les moyens de paiement disponibles sont indiqués au moment de la commande.</p>
+<p><strong>Livraison.</strong> Zones, frais et délais sont indiqués avant validation : <span class="todo">à confirmer</span>.</p>
+<p><strong>Droit de rétractation.</strong> Pour les ventes à distance, le consommateur dispose en principe de 14 jours à compter de la réception pour se rétracter, sauf exceptions prévues par la loi. Adresse et modalités de retour : <span class="todo">à compléter</span>.</p>
+<p><strong>Garanties légales.</strong> Les consommateurs bénéficient de la garantie légale de conformité et de la garantie contre les vices cachés.</p>
+<p><strong>Réclamations.</strong> beautyglams972@gmail.com ou 0696 02 96 42.</p>
+<p><strong>Médiation de la consommation.</strong> Médiateur : <span class="todo">coordonnées à compléter</span>.</p>
+
+<h3>Politique de confidentialité</h3>
+<p>Nous pouvons collecter vos nom, prénom, adresses de livraison et de facturation, e-mail, téléphone et informations de commande, pour traiter et suivre vos commandes, organiser les livraisons, répondre à vos demandes, gérer les réclamations et respecter nos obligations légales. Les données de paiement sont traitées par les prestataires de paiement. Pour exercer vos droits : beautyglams972@gmail.com. Ce site n’utilise aucun cookie ni outil de mesure d’audience. <span class="todo">À modifier si vous en ajoutez.</span></p>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<p><strong>JR SIGNATURE</strong>, exploitée par JR COSMETICS · Le Lamentin, Martinique</p>
+<p style="margin-top:.6rem"><a href="#legal">Mentions légales</a><a href="#legal">CGV</a><a href="#legal">Confidentialité</a><a href="mailto:beautyglams972@gmail.com">Écrire</a></p>
+</div></footer>
+
+<a class="wa" id="wa-float" href="#">WhatsApp</a>
+
+<script>
+// ====== À MODIFIER ======
+const WHATSAPP = "596696029642"; // 0696 02 96 42, indicatif Martinique +596
+// Ajoutez vos produits ici. Exemple :
+// {nom:"Nom du produit", prix:"19,90 €", description:"Courte description.", image:"images/produit1.jpg"}
+const PRODUITS = [];
+// ========================
+
+const wa = t => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(t)}`;
+document.getElementById("wa-main").href = wa("Bonjour JR SIGNATURE, je souhaite passer une commande.");
+document.getElementById("wa-float").href = wa("Bonjour JR SIGNATURE, j’ai une question.");
+
+const grille = document.getElementById("grille");
+if (!PRODUITS.length) {
+  grille.outerHTML = '<div class="vide"><p>Le catalogue arrive bientôt. En attendant, demandez la liste des produits et les prix sur WhatsApp.</p><p style="margin-top:1rem"><a class="btn" href="' + wa("Bonjour, pouvez-vous m’envoyer la liste de vos produits et leurs prix ?") + '">Demander la liste</a></p></div>';
+} else {
+  const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  grille.innerHTML = PRODUITS.map(p => `<article class="prod">
+    ${p.image ? `<img src="${esc(p.image)}" alt="${esc(p.nom)}" loading="lazy">` : ""}
+    <h3>${esc(p.nom)}</h3><p class="prix">${esc(p.prix)}</p><p>${esc(p.description)}</p>
+    <a class="btn" href="${wa("Bonjour, je souhaite commander : " + p.nom + " (" + p.prix + ")")}">Commander</a>
+  </article>`).join("");
+}
+</script>
+</body>
+</html>
